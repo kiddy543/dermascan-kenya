@@ -1,0 +1,24 @@
+{
+  "overview": "An AI-powered skin disease symptom checker designed for Kenya. Users describe their symptoms through a guided form — body areas, duration, severity, itching, age, gender, region, and fever — and receive an instant assessment of the most likely skin disease (acne, eczema, ringworm, psoriasis, or scabies) with confidence scores, a probability chart, and Kenyan-localized treatment recommendations.",
+  "features": [
+    "Symptom input form with body area checkboxes, sliders, and demographic fields",
+    "Disease scoring algorithm with Kenyan regional prevalence weighting",
+    "Results page with top disease, confidence %, and Recharts probability bar chart",
+    "Kenyan-localized treatment recommendations with pharmacy and hospital references",
+    "Prevention tips per disease",
+    "Medical disclaimer on results",
+    "Anonymous submission storage",
+    "About page explaining algorithm",
+    "Mobile-first responsive design"
+  ],
+  "category": "tool",
+  "tags": [
+    "health",
+    "kenya",
+    "symptom-checker",
+    "skin-disease",
+    "ai",
+    "mobile-first"
+  ],
+  "last_updated": "2026-05-04T09:15:44.945Z"
+}

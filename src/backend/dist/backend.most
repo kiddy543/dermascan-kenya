@@ -1,0 +1,23 @@
+// Version: 1.0.0
+type AssessmentRecord__962517482 =
+  {
+    bodyAreas : [Text];
+    region : Text;
+    scores : [DiseaseScore__313040491];
+    timestamp : Time__900049286
+  };
+type DiseaseScore__313040491 = {disease : Text; score : Nat};
+type Int__270357528 = Int__616954475;
+type Int__616954475 = Int;
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Time__796480547 = Int__270357528;
+type Time__900049286 = Time__796480547;
+actor {
+  stable assessments :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?AssessmentRecord__962517482]];
+      var elementIndex : Nat__490723111
+    }
+};

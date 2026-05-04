@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: Inter;
+    --font-body: Inter;
+    --font-mono: JetBrainsMono;
+    --radius: 0.625rem;
+
+    --background: 0.98 0.02 85;
+    --foreground: 0.25 0.02 210;
+    --card: 0.99 0.01 85;
+    --card-foreground: 0.25 0.02 210;
+    --popover: 0.99 0.01 85;
+    --popover-foreground: 0.25 0.02 210;
+
+    --primary: 0.55 0.18 180;
+    --primary-foreground: 0.99 0 0;
+
+    --secondary: 0.95 0.05 85;
+    --secondary-foreground: 0.3 0.02 200;
+    --muted: 0.92 0.03 85;
+    --muted-foreground: 0.5 0.01 200;
+
+    --accent: 0.65 0.22 45;
+    --accent-foreground: 0.99 0 0;
+
+    --destructive: 0.55 0.22 30;
+    --destructive-foreground: 0.99 0 0;
+
+    --border: 0.88 0.02 85;
+    --input: 0.93 0.02 85;
+    --ring: 0.55 0.18 180;
+
+    --chart-1: 0.55 0.18 180;
+    --chart-2: 0.65 0.22 45;
+    --chart-3: 0.75 0.15 120;
+    --chart-4: 0.45 0.12 200;
+    --chart-5: 0.7 0.18 30;
+
+    --sidebar: 0.99 0.01 85;
+    --sidebar-foreground: 0.25 0.02 210;
+    --sidebar-primary: 0.55 0.18 180;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.92 0.03 85;
+    --sidebar-accent-foreground: 0.3 0.02 200;
+    --sidebar-border: 0.88 0.02 85;
+    --sidebar-ring: 0.55 0.18 180;
+  }
+
+  .dark {
+    --background: 0.12 0.01 200;
+    --foreground: 0.95 0.02 85;
+    --card: 0.16 0.01 200;
+    --card-foreground: 0.95 0.02 85;
+    --popover: 0.2 0.01 200;
+    --popover-foreground: 0.95 0.02 85;
+
+    --primary: 0.7 0.15 180;
+    --primary-foreground: 0.12 0.01 200;
+
+    --secondary: 0.2 0.01 200;
+    --secondary-foreground: 0.92 0.03 85;
+    --muted: 0.25 0.01 200;
+    --muted-foreground: 0.65 0.01 85;
+
+    --accent: 0.72 0.18 45;
+    --accent-foreground: 0.12 0.01 200;
+
+    --destructive: 0.65 0.19 22;
+    --destructive-foreground: 0.12 0.01 200;
+
+    --border: 0.25 0.01 200;
+    --input: 0.22 0.01 200;
+    --ring: 0.7 0.15 180;
+
+    --chart-1: 0.7 0.15 180;
+    --chart-2: 0.72 0.18 45;
+    --chart-3: 0.72 0.12 120;
+    --chart-4: 0.68 0.12 200;
+    --chart-5: 0.7 0.15 30;
+
+    --sidebar: 0.16 0.01 200;
+    --sidebar-foreground: 0.95 0.02 85;
+    --sidebar-primary: 0.7 0.15 180;
+    --sidebar-primary-foreground: 0.12 0.01 200;
+    --sidebar-accent: 0.25 0.01 200;
+    --sidebar-accent-foreground: 0.92 0.03 85;
+    --sidebar-border: 0.25 0.01 200;
+    --sidebar-ring: 0.7 0.15 180;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .shadow-medical {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 2px 6px rgba(0, 0, 0, 0.08);
+  }
+
+  .accent-underline {
+    border-bottom: 3px solid oklch(var(--primary));
+    display: block;
+    width: fit-content;
+  }
+}

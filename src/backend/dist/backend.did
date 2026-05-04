@@ -1,0 +1,33 @@
+type ModelInfo = 
+ record {
+   algorithm: text;
+   diseases: vec text;
+   version: text;
+ };
+type DiseaseScore = 
+ record {
+   disease: text;
+   score: nat;
+ };
+type AssessmentResult = 
+ record {
+   confidence: nat;
+   scores: vec DiseaseScore;
+   topDisease: text;
+ };
+type AssessmentInput = 
+ record {
+   age: nat;
+   bodyAreas: vec text;
+   duration: nat;
+   fever: bool;
+   gender: text;
+   itching: nat;
+   region: text;
+   severity: nat;
+ };
+service : {
+  assess: (input: AssessmentInput) -> (AssessmentResult);
+  assessmentCount: () -> (nat) query;
+  modelInfo: () -> (ModelInfo) query;
+}
